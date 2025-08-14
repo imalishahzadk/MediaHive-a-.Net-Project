@@ -1,0 +1,37 @@
+﻿@model IEnumerable<MediaHive.Models.Assignment>
+@{
+    ViewData["Title"] = "Assignments List";
+}
+
+<h2>@ViewData["Title"]</h2>
+<a asp-action="Create" class="btn btn-primary mb-3">Add New Assignment</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Assignment ID</th>
+            <th>Media</th>
+            <th>Club</th>
+            <th>Due Date</th>
+            <th>Returned On</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.AssignmentId</td>
+                <td>@item.Media?.Title</td>
+                <td>@item.Club?.Name</td>
+                <td>@item.DueDate.ToShortDateString()</td>
+                <td>@(item.ReturnedOn?.ToShortDateString() ?? "Not returned")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.AssignmentId" class="btn btn-sm btn-warning">Edit</a>
+                    @* <a asp-action="Details" asp-route-id="@item.AssignmentId" class="btn btn-sm btn-info">Details</a> *@
+                    <a asp-action="Delete" asp-route-id="@item.AssignmentId" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

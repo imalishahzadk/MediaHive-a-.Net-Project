@@ -1,0 +1,90 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+
+
+/* Smooth page feel */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Brand gradient */
+.brand-gradient {
+    background: linear-gradient(90deg, #0d6efd 0%, #20c997 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Navbar polish + shrink */
+#mainNav {
+    transition: padding .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+
+    #mainNav.nav-shrink {
+        padding-top: .35rem !important;
+        padding-bottom: .35rem !important;
+        background-color: rgba(33,37,41,.95) !important;
+        box-shadow: 0 .25rem .75rem rgba(0,0,0,.25);
+    }
+
+/* Active & hover underline */
+.navbar .nav-link {
+    position: relative;
+}
+
+    .navbar .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: .4rem;
+        height: 2px;
+        width: 0;
+        background: currentColor;
+        transition: width .2s ease;
+    }
+
+    .navbar .nav-link:hover::after, .navbar .nav-link.active::after {
+        width: 100%;
+    }
+
+/* Card hover lift */
+.card-hover {
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+    .card-hover:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.08);
+    }
+
+/* Reveal on scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity .6s ease, transform .6s ease;
+}
+
+.reveal-show {
+    opacity: 1;
+    tr

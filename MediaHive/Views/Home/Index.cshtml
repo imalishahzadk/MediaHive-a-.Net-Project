@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "Welcome to MediaHive";
+}
+
+<section class="text-center my-5 reveal" style="transition-delay:.05s">
+    <h1 class="display-4 fw-bold"><span class="brand-gradient">Welcome to MediaHive</span> 🎬</h1>
+    <p class="lead mt-3 text-muted">
+        A community where stories come alive — explore books, movies, and connect with fellow enthusiasts.
+    </p>
+</section>
+
+<div class="row text-center mt-5 g-4">
+    <div class="col-md-4 reveal" style="transition-delay:.1s">
+        <div class="card h-100 shadow-sm border-0 card-hover">
+            <div class="card-body">
+                <h5 class="card-title">📚 Media Library</h5>
+                <p class="card-text">Browse a curated collection of books and movies. Discover new favorites every week!</p>
+                <a class="btn btn-outline-primary" asp-controller="Media" asp-action="Index">Explore Media</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 reveal" style="transition-delay:.2s">
+        <div class="card h-100 shadow-sm border-0 card-hover">
+            <div class="card-body">
+                <h5 class="card-title">👥 Join a Club</h5>
+                <p class="card-text">Participate in clubs with themed discussions and monthly challenges.</p>
+                <a class="btn btn-outline-primary" asp-controller="Clubs" asp-action="Index">View Clubs</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 reveal" style="transition-delay:.3s">
+        <div class="card h-100 shadow-sm border-0 card-hover">
+            <div class="card-body">
+                <h5 class="card-title">💬 Start a Discussion</h5>
+                <p class="card-text">Share reviews, rate media, and comment on what you love—or hate.</p>
+                <a class="btn btn-outline-primary" asp-controller="Discussion" asp-action="Index">Start Talking</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-5 text-center reveal" style="transition-delay:.35s">
+    <a asp-controller="Users" asp-action="Index" class="btn btn-lg btn-success">View User Directory</a>
+</div>

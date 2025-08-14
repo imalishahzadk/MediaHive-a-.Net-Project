@@ -1,0 +1,57 @@
+﻿@model MediaHive.Models.Assignment
+@{
+    ViewData["Title"] = "Edit Assignment";
+}
+
+<h2>@ViewData["Title"]</h2>
+<hr />
+
+<form asp-action="Edit" method="post" class="needs-validation" novalidate>
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="AssignmentId" />
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="form-group mb-3">
+        <label asp-for="MediaId" class="form-label">Media</label>
+        <select asp-for="MediaId" class="form-control" asp-items="@(ViewData["MediaId"] as SelectList)" required>
+            <option value="">-- Select Media --</option>
+        </select>
+        <span asp-validation-for="MediaId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="ClubId" class="form-label">Club</label>
+        <select asp-for="ClubId" class="form-control" asp-items="@(ViewData["ClubId"] as SelectList)" required>
+            <option value="">-- Select Club --</option>
+        </select>
+        <span asp-validation-for="ClubId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="DueDate" class="form-label">Due date</label>
+        <input asp-for="DueDate" type="date" class="form-control" required />
+        <span asp-validation-for="DueDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-4">
+        <label asp-for="ReturnedOn" class="form-label">Returned on</label>
+        <input asp-for="ReturnedOn" type="date" class="form-control" />
+        <span asp-validation-for="ReturnedOn" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.querySelector("form.needs-validation");
+            form.addEventListener("submit", function (e) {
+                if (!form.checkValidity()) { e.preventDefault(); e.stopPropagation(); }
+                form.classList.add("was-validated");
+            }, false);
+        });
+    </script>
+}

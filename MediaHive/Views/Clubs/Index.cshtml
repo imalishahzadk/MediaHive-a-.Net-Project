@@ -1,0 +1,37 @@
+﻿@model IEnumerable<MediaHive.Models.Club>
+
+@{
+    ViewData["Title"] = "Clubs";
+}
+
+<h2>Club List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New Club</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Joined On</th>
+            <th>Created By</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.JoinedOn?.ToShortDateString()</td>
+                <td>@item.Creator?.Name</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-info">Details</a>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-warning">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

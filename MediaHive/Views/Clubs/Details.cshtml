@@ -1,0 +1,29 @@
+﻿@model MediaHive.Models.Club
+
+@{
+    ViewData["Title"] = "Club Details";
+}
+
+<h2>Club Details</h2>
+
+<div class="form-horizontal">
+    <div class="form-group">
+        <label class="control-label">Club Name:</label>
+        <p class="form-control-static">@Model.Name</p>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label">Created By (User ID):</label>
+        <p class="form-control-static">@Model.CreatedBy</p>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label">Joined On:</label>
+        <p class="form-control-static">@Model.JoinedOn?.ToString("yyyy-MM-dd HH:mm")</p>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</div>

@@ -1,0 +1,37 @@
+﻿@model MediaHive.Models.Club
+@{
+    ViewData["Title"] = "Create Club";
+}
+<h2>Create Club</h2>
+<hr />
+
+<form asp-action="Create" method="post" class="needs-validation" novalidate>
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="form-group">
+        <label asp-for="Name">Club Name</label>
+        <input asp-for="Name" class="form-control" required />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="JoinedOn">Joined On</label>
+        <input asp-for="JoinedOn" class="form-control" type="datetime-local" />
+        <span asp-validation-for="JoinedOn" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="CreatedBy">Created By</label>
+        <select asp-for="CreatedBy" class="form-control" asp-items="ViewBag.CreatedBy" required>
+            <option value="">-- Select user --</option>
+        </select>
+        <span asp-validation-for="CreatedBy" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Create</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

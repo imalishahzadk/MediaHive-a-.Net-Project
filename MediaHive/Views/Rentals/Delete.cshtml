@@ -1,0 +1,33 @@
+﻿@model MediaHive.Models.Rental
+@{
+    ViewData["Title"] = "Delete Rental";
+}
+
+<h2>@ViewData["Title"]</h2>
+<hr />
+
+<div class="alert alert-warning">Are you sure you want to delete this rental?</div>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <dl class="row mb-0">
+            <dt class="col-sm-3">User</dt>
+            <dd class="col-sm-9">@(Model.User?.Name ?? $"#{Model.UserId}")</dd>
+
+            <dt class="col-sm-3">Media</dt>
+            <dd class="col-sm-9">@(Model.Media?.Title ?? $"#{Model.MediaId}")</dd>
+
+            <dt class="col-sm-3">Due Date</dt>
+            <dd class="col-sm-9">@(Model.DueDate?.ToString("yyyy-MM-dd") ?? "—")</dd>
+
+            <dt class="col-sm-3">Returned On</dt>
+            <dd class="col-sm-9">@(Model.ReturnedOn?.ToString("yyyy-MM-dd") ?? "—")</dd>
+        </dl>
+    </div>
+</div>
+
+<form asp-action="Delete" asp-route-id="@Model.RentalId" method="post">
+    @Html.AntiForgeryToken()
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

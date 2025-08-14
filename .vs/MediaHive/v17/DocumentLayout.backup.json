@@ -1,0 +1,873 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\assignments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\assignments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\rentals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\rentals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\discussion\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\discussion\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\discussion\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\discussion\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\discussion\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\discussion\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\discussioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\discussioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\discussion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\discussion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\discussion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\discussion\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\rentals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\rentals\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\rentals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\rentals\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\rentals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\rentals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\rentalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\rentalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\rating.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\assignments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\assignments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\assignments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\assignments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\assignments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\assignments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\assignmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\assignmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\clubs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\clubs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\media\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\media\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\clubs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\clubs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\clubscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\clubscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\club.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\club.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\clubs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\clubs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\media\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\media\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\mediacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\mediacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\media\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\media\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\controllers\\ratingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\media\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\media\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\clubs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\clubs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\clubmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\clubmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\media\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\media\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\clubs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\clubs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\rentals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\rentals\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\discussion\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\discussion\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|c:\\users\\ali shahzad k\\source\\repos\\mediahive\\mediahive\\views\\assignments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CAA91379-D6DA-460E-B80B-6B53D534B7FE}|MediaHive\\MediaHive.csproj|solutionrelative:mediahive\\views\\assignments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MediaHive\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MediaHive\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEcAAAAAAAAAAADwv1oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-10T13:56:28.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Discussion\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Discussion\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:42:41.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Discussion\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Edit.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Discussion\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:43:19.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Discussion\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Delete.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Discussion\\Delete.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:42:54.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Rentals\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Delete.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Rentals\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAcwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:45:38.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Assignments\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Delete.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Assignments\\Delete.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:40:58.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T12:27:37.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAYwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T12:30:57.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Create.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Discussion\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Create.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Discussion\\Create.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAiwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:43:08.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DiscussionController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\DiscussionController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\DiscussionController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\DiscussionController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\DiscussionController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAqwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T14:36:59.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Discussion.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Discussion.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\Discussion.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Discussion.cs",
+              "RelativeToolTip": "MediaHive\\Models\\Discussion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:31:47.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Rating.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Rating.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\Rating.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Rating.cs",
+              "RelativeToolTip": "MediaHive\\Models\\Rating.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:31:12.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Rentals\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Rentals\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:46:22.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Rentals\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Edit.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Rentals\\Edit.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:45:48.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAcwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T09:45:03.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Rental.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\Rental.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Rental.cs",
+              "RelativeToolTip": "MediaHive\\Models\\Rental.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:40:03.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Create.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Rentals\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Create.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Rentals\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:45:25.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RentalsController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\RentalsController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\RentalsController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\RentalsController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\RentalsController.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:38:57.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Assignments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Assignments\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:39:19.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Assignments\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Edit.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Assignments\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:39:58.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Create.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Assignments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Create.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Assignments\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:39:36.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AssignmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\AssignmentsController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\AssignmentsController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\AssignmentsController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\AssignmentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:00:24.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Assignment.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\Assignment.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Assignment.cs",
+              "RelativeToolTip": "MediaHive\\Models\\Assignment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:30:47.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Clubs\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Delete.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Clubs\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:41:56.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\Media.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Media.cs",
+              "RelativeToolTip": "MediaHive\\Models\\Media.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:39:48.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Clubs\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Edit.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Clubs\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:42:20.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Create.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Clubs\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Create.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Clubs\\Create.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:42:08.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ClubsController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\ClubsController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\ClubsController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\ClubsController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\ClubsController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAqwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:38:22.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Club.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Club.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\Club.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\Club.cs",
+              "RelativeToolTip": "MediaHive\\Models\\Club.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:39:29.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Details.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Media\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Details.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Media\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:44:36.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Media\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Delete.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Media\\Delete.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:44:09.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\User.cs",
+              "RelativeToolTip": "MediaHive\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:39:16.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Create.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Media\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Create.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Media\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:43:58.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MediaController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\MediaController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\MediaController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\MediaController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\MediaController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAUwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:38:39.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T13:00:12.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:58:21.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:38:03.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Program.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Program.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Program.cs",
+              "RelativeToolTip": "MediaHive\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:43:05.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T09:44:30.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RatingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\RatingsController.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Controllers\\RatingsController.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Controllers\\RatingsController.cs",
+              "RelativeToolTip": "MediaHive\\Controllers\\RatingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T14:49:36.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Media\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Media\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:43:47.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Index.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Clubs\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Index.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Clubs\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:41:31.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ClubMember.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\ClubMember.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\ClubMember.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\ClubMember.cs",
+              "RelativeToolTip": "MediaHive\\Models\\ClubMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:22:50.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\appsettings.json",
+              "RelativeDocumentMoniker": "MediaHive\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\appsettings.json",
+              "RelativeToolTip": "MediaHive\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T19:42:23.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "MediaHive\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T20:24:18.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "MediaHive\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "MediaHive\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T19:40:18.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Media\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Media\\Edit.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Media\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:44:19.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Details.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Clubs\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Clubs\\Details.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Clubs\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:41:44.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Details.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Rentals\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Rentals\\Details.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Rentals\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:46:03.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Details.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Discussion\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Discussion\\Details.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Discussion\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:43:30.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Details.cshtml",
+              "RelativeDocumentMoniker": "MediaHive\\Views\\Assignments\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Ali Shahzad K\\source\\repos\\MediaHive\\MediaHive\\Views\\Assignments\\Details.cshtml",
+              "RelativeToolTip": "MediaHive\\Views\\Assignments\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T20:41:12.993Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

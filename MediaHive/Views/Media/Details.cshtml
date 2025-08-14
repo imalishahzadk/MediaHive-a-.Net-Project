@@ -1,0 +1,46 @@
+﻿@model MediaHive.Models.Media
+
+@{
+    ViewData["Title"] = "Media Details";
+}
+
+<h2>Media Details</h2>
+
+<hr />
+
+<div class="card p-4">
+    <dl class="row">
+        <dt class="col-sm-3">Media Code</dt>
+        <dd class="col-sm-9">@Model.MediaId</dd>
+
+        <dt class="col-sm-3">Title</dt>
+        <dd class="col-sm-9">@Model.Title</dd>
+
+        <dt class="col-sm-3">Type</dt>
+        <dd class="col-sm-9">@Model.Type</dd>
+
+        <dt class="col-sm-3">Genre</dt>
+        <dd class="col-sm-9">@Model.Genre</dd>
+
+        <dt class="col-sm-3">Description</dt>
+        <dd class="col-sm-9">@Model.Description</dd>
+
+        <dt class="col-sm-3">Cover Image</dt>
+        <dd class="col-sm-9">
+            @if (!string.IsNullOrEmpty(Model.CoverImage))
+            {
+                <img src="@Model.CoverImage" alt="Cover" class="img-fluid rounded" style="max-height: 200px;" />
+            }
+            else
+            {
+                <span class="text-muted">No image available</span>
+            }
+        </dd>
+    </dl>
+
+    <div>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>

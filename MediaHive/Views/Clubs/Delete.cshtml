@@ -1,0 +1,34 @@
+﻿@model MediaHive.Models.Club
+
+@{
+    ViewData["Title"] = "Delete Club";
+}
+
+<h2>Delete Club</h2>
+
+<h4>Are you sure you want to delete this club?</h4>
+<hr />
+
+<div class="form-horizontal">
+    <div class="form-group">
+        <label class="control-label">Club Name:</label>
+        <p class="form-control-static">@Model.Name</p>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label">Created By (User ID):</label>
+        <p class="form-control-static">@Model.CreatedBy</p>
+    </div>
+
+    <div class="form-group">
+        <label class="control-label">Joined On:</label>
+        <p class="form-control-static">@Model.JoinedOn?.ToString("yyyy-MM-dd HH:mm")</p>
+    </div>
+</div>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

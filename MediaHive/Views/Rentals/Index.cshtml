@@ -1,0 +1,36 @@
+﻿@model IEnumerable<MediaHive.Models.Rental>
+
+@{
+    ViewData["Title"] = "Rental Records";
+}
+
+<h2>Rental Records</h2>
+<a asp-action="Create" class="btn btn-primary mb-3">Add New Rental</a>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>User</th>
+            <th>Media</th>
+            <th>Due Date</th>
+            <th>Returned On</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var rental in Model)
+        {
+            <tr>
+                <td>@rental.User?.Name</td>
+                <td>@rental.Media?.Title</td>
+                <td>@(rental.DueDate?.ToString("yyyy-MM-dd") ?? "N/A")</td>
+                <td>@(rental.ReturnedOn?.ToString("yyyy-MM-dd") ?? "Not Returned")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@rental.RentalId" class="btn btn-sm btn-warning">Edit</a>
+                    @* <a asp-action="Details" asp-route-id="@rental.RentalId" class="btn btn-sm btn-info">Details</a> *@
+                    <a asp-action="Delete" asp-route-id="@rental.RentalId" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

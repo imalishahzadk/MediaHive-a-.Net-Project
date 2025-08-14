@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - MediaHive</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/MediaHive.styles.css" asp-append-version="true" />
+    @RenderSection("Styles", required: false)
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    @*
+      Helper to mark current page active
+    *@
+    @{
+        Func<string, string, string> Active = (ctrl, act) =>
+        {
+            var c = (ViewContext.RouteData.Values["controller"]?.ToString() ?? "");
+            var a = (ViewContext.RouteData.Values["action"]?.ToString() ?? "");
+            return (string.Equals(c, ctrl, StringComparison.OrdinalIgnoreCase)
+            && (string.IsNullOrEmpty(act) || string.Equals(a, act, StringComparison.OrdinalIgnoreCase)))
+            ? "active" : "";
+        };
+    }
+
+    <!-- Sticky / shrinking header -->
+    <header class="sticky-top">
+        <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" asp-controller="Home" asp-action="Index">
+                    <span class="brand-gradient">MediaHive</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"
+                        aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div id="navContent" class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link @Active("Home", "Index")" asp-controller="Home" asp-action="Index">Home</a></li>
+                        <li class="nav-item"><a class="nav-link @Active("Users", "")" asp-controller="Users" asp-action="Index">Users</a></li>
+                        <li class="nav-item"><a class="nav-link @Active("Media", "")" asp-controller="Media" asp-action="Index">Media</a></li>
+                        <li class="nav-item"><a class="nav-link @Active("Clubs", "")" asp-controller="Clubs" asp-action="Index">Clubs</a></li>
+                        <li class="nav-item"><a class="nav-link @Active("Assignments", "")" asp-controller="Assignments" asp-action="Index">Assignments</a></li>
+                        <li class="nav-item"><a class="nav-link @Active("Rentals", "")" asp-controller="Rentals" asp-action="Index">Rentals</a></li>
+                        <li class="nav-item"><a class="nav-link @Active("Discussion", "")" asp-controller="Discussion" asp-action="Index">Discussions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main role="main" class="flex-grow-1">
+        <div class="container py-5">
+            @RenderBody()
+        </div>
+    </main>
+
+    <!-- Sticky footer -->
+    <footer class="mt-auto bg-dark text-light border-top">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between py-3">
+            <span class="small">© @DateTime.Now.Year <strong>MediaHive</strong></span>
+            <span class="small text-white-50">Built with ASP.NET Core & Bootstrap</span>
+        </div>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Shrink header on scroll
+        const nav = document.getElementById('mainNav');
+        const shrink = () => nav.classList.toggle('nav-shrink', window.scrollY > 8);
+        document.addEventListener('scroll', shrink); shrink();
+
+        // Reveal-on-scroll animations
+        const obs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('reveal-show'); });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    </script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
